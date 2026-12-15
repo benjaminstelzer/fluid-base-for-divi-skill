@@ -1,16 +1,26 @@
 ---
 name: fluid-base-for-divi
-description: "Use for Fluid Base for Divi in WordPress. Set up the plugin, build or audit Divi 5 and Divi 4 sites, and diagnose typography, spacing, layout widths, presets, module overrides and sync. Also use when a Divi design task involves active Fluid Base settings or --fb- variables, even if the request only mentions Schriftgrößen, Abstände or responsive layouts."
-compatibility: "Agent Skills host. Designed for Codex. Guidance works from supplied evidence. Site changes require authorized WordPress access to Divi and Fluid Base. Visual checks require a browser or supplied renders. Other hosts untested."
+description: "Use for WordPress sites using Fluid Base for Divi 5 or Divi 4. Covers plugin setup, presets, module overrides, sync and recovery. Pair with scoville-ui for design work and consistency checks when Fluid Base is active or --fb- variables appear, including typography, spacing, widths, Schriftgrößen and Abstände."
+compatibility: "Agent Skills host. Designed for Codex. Guidance works from supplied evidence. Site changes require authorized WordPress access to Divi and Fluid Base. Scoville UI is optional. Visual checks require a browser or supplied renders. Measuring live layout needs browser access. Other hosts untested."
 ---
 
 # Fluid Base for Divi
 
 Find the setting that controls the requested result. A larger heading on one page, a different size for every Blurb title and a change to the whole type scale are three different jobs.
 
+## Working with Scoville UI
+
+For a Divi interface task, use the installed `scoville-ui` Skill alongside this one when available and allowed. Read it before choosing tools or making changes. Skip it when excluded. Fluid Base works independently for setup, transfers and recovery.
+
+- **Scoville UI** determines the UI scope, audit or implementation mode, evidence allowed, accessibility, layout and consistency checks. Apply its WordPress admin guidance to supported admin screens. A visitor-facing Divi page follows the frontend rules even when edited from WordPress.
+- **Fluid Base** identifies the active design settings, affected areas, variable assignments, Divi controls and saved-field behavior. A preset's shipped values describe a starting point. Use the project's actual design and intentional exceptions to decide what should match.
+- Use one inspection and one report. For each issue connect the expected relationship to the responsible setting, the affected instances and the evidence. A computed size can explain the result. It cannot establish the intended size by itself.
+
+Apply the selected mode to all examples and linked procedures below. For source review use the supplied files and authorized static evidence. For an appearance audit follow the permitted rendered checks without saving. During implementation a save, reload, browser check, repair or publication still needs to fit the task and evidence route. A missing check stays unverified.
+
 ## Establish the scope
 
-Use the site's actual Divi and Fluid Base versions, active theme, preset and enabled panels. Check a representative module and the template that renders it. A Divi 5 site can still render legacy modules. A ZIP in a project folder proves neither activation nor configuration. If access is limited, explain what the available settings, export or screenshots establish and which check would resolve the remaining uncertainty.
+Use the site's actual Divi and Fluid Base versions, active theme, preset and enabled panels. Identify the affected modules and the templates that render them. A Divi 5 site can still render legacy modules. A ZIP in a project folder proves neither activation nor configuration. If access is limited, explain what the available settings, export or screenshots establish and which check would resolve the remaining uncertainty.
 
 For instructions, give the shortest route through the relevant controls in the user's language. For an audit, inspect without saving. For implementation, keep changes within the requested scope. An instruction to adjust one page does not authorize applying a site-wide preset. If Fluid Base is absent, use the site's existing tools unless installation is part of the task.
 
@@ -25,10 +35,12 @@ For instructions, give the shortest route through the relevant controls in the u
 | A single field or instance | Its native Visual Builder settings and Fluid Base controls. See [field behavior](references/design.md#one-exception). |
 | Values revert, a change is missing, import, reset or deactivation | [Sync and recovery](references/setup.md#when-a-value-does-not-stick). Distinguish repair, replacement and restoration before acting. |
 
-Preserve intentional exceptions, responsive states and Divi presets. Prefer an existing Fluid Base assignment or a supported Divi setting. If neither controls the affected element, explain the gap and scope any CSS to that element. Avoid recreating a parallel scale with fixed sizes, new clamp formulas or broad overrides.
+Preserve intentional exceptions, responsive states and Divi presets. Prefer an existing Fluid Base assignment or a supported Divi setting. Before adding CSS, show which requirement the supported settings and existing components cannot meet. Apply any necessary exception at the narrowest responsible layer. Avoid recreating a parallel scale with fixed sizes, new clamp formulas or broad overrides.
 
 ## Check the result
 
-Compare the target with another instance that should follow it and one that should stay unchanged. After a save, check the panel result, sync status where applicable and a fresh page load. For visual work compare the front end with the Builder at narrow, intermediate and wide widths. Inspect the actual text or control, its computed value and the winning declaration. A variable existing in the stylesheet only proves that it was defined.
+For a local change, identify what should change and what must stay unchanged. For a consistency audit, cover the requested regions and variants, including shared templates, responsive states and intentional exceptions. Group by purpose across module types. For example, a link styled as an action and a form submit button may need equal outer heights even though Divi exposes different settings.
 
-Report the setting changed, its reach, what you observed and any unverified state. Keep site-specific details out of reusable instructions. For version differences consult the installed controls and the [Fluid Base manual](https://fluid-base-for-divi.com/user-manual/).
+Use the evidence selected above. After authorized settings changes check the panel result and relevant sync status. When rendered checks apply, inspect the winning declaration and the visible result at the affected widths. Compare Builder and frontend only where both matter. A defined variable alone cannot show that the element uses it. Report observed results separately from intended effects.
+
+For version differences consult the installed controls and the [Fluid Base manual](https://fluid-base-for-divi.com/user-manual/).

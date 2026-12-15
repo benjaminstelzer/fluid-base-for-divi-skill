@@ -19,9 +19,17 @@ This Agent Skill helps you work with [Fluid Base for Divi](https://fluid-base-fo
 
 > Make the space between the image and title smaller in this Blurb only. Keep the other Blurbs connected.
 
+### Working with Scoville UI
+
+If you use [Scoville UI](https://github.com/benjaminstelzer/scoville-ui), you can ask for both Skills in the same request.
+
+> Use $scoville-ui and $fluid-base-for-divi to check the spacing on this page. Include the mobile layout and leave the site unchanged.
+
+Scoville UI checks which elements should line up. Fluid Base helps trace the difference to a setting. For example, the space below a heading can come from the title itself, the gap between modules or both.
+
 ## Install
 
-The Skill is designed for Codex and requires an Agent Skills host. With an export or screenshots it can explain settings, while live changes need authorized WordPress access to Divi and Fluid Base and visual checks need a browser or supplied renders. Other hosts are untested.
+The Skill is designed for Codex and requires an Agent Skills host. With an export or screenshots it can explain settings, while live changes need authorized WordPress access to Divi and Fluid Base and visual checks need a browser or supplied renders. Measuring a live layout requires browser access. Scoville UI is optional. Other hosts are untested.
 
 ```text
 Install this Agent Skill for all my projects from this exact package directory:
