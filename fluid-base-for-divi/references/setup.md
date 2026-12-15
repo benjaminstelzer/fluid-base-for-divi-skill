@@ -2,13 +2,15 @@
 
 ## Install or adopt
 
+Manual sections for [installation](https://fluid-base-for-divi.com/user-manual/#firstsetup), [preset changes](https://fluid-base-for-divi.com/user-manual/#manual-style), [sync and import](https://fluid-base-for-divi.com/user-manual/#settings) and [deactivation](https://fluid-base-for-divi.com/user-manual/#deactivation-cleanup).
+
 Use the distribution supplied for this site. Check the active Divi version and package requirements. In WordPress use Plugins → Add New Plugin → Upload Plugin, install the ZIP, activate it and open Divi → Fluid Base → Setup. The Skill itself contains no plugin files.
 
 On an existing site, identify representative layouts and any manual exceptions before applying changes. A full site backup covers saved content. The plugin's JSON export covers configuration. Use staging when available for broad changes.
 
 ### Divi 5
 
-The first-run wizard distinguishes new and existing sites. A Fluid Base preset replaces plugin configuration. Divi module presets have a different scope.
+The first-run wizard distinguishes new and existing sites. Applying a Fluid Base preset replaces the plugin configuration. Divi module presets still define reusable module styles. Under Setup → Style, **Divi-Like** starts closer to Divi's proportions and **Fluid Base** uses the plugin's own proportions. Both offer a typography-only option and one that includes spacing and layout. Choose the scope separately from the proportions.
 
 - For a new design the wizard starts with **Fluid Base – Fluid Typography & Spacing**. This brings in layout and spacing as well as type. On an existing site check for additional gaps and changed widths.
 - For an existing design whose layout should stay intact, consider **Fluid Base – Fluid Typography**. Text changes can still change wrapping and page height.

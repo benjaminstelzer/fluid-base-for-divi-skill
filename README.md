@@ -1,8 +1,10 @@
 # Fluid Base for Divi Skill
 
-Changing the size of one Blurb title is easy. The interesting question is what happens to the other Blurbs the next time you save your settings.
+[Fluid Base for Divi](https://fluid-base-for-divi.com/) lets you set up font sizes and spacing once in WordPress and reuse them across Divi layouts. You choose how much the sizes grow between small and large screens and which parts of the site use them.
 
-This Agent Skill helps you work with [Fluid Base for Divi](https://fluid-base-for-divi.com/) in WordPress. It helps the agent find out whether a change belongs in the shared design, in the settings for a module type or in a single module.
+Say you want more space inside a card. You can change the spacing scale, assign a larger step to every card of that type or edit just this one. This Agent Skill helps you work out which setting to change and what else it would affect.
+
+The [user manual](https://fluid-base-for-divi.com/user-manual/) walks you through the plugin. The [Blurb example](https://fluid-base-for-divi.com/user-manual/#blurb-example) shows what happens when two modules share settings and you change one of them.
 
 ## How it works
 
@@ -12,6 +14,8 @@ This Agent Skill helps you work with [Fluid Base for Divi](https://fluid-base-fo
 - It distinguishes a missing connection from a deliberate exception. It won't reset all managed fields to fix a single title.
 
 ## How to use
+
+> What would Fluid Base do for my existing Divi site if I only want the text to scale?
 
 > Use $fluid-base-for-divi to check why the text in my Theme Builder footer ignores the classic footer settings. Leave the site unchanged.
 

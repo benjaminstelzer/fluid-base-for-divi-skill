@@ -1,12 +1,24 @@
 ---
 name: fluid-base-for-divi
-description: "Use for WordPress sites using Fluid Base for Divi 5 or Divi 4. Covers plugin setup, presets, module overrides, sync and recovery. Pair with scoville-ui for design work and consistency checks when Fluid Base is active or --fb- variables appear, including typography, spacing, widths, Schriftgrößen and Abstände."
+description: "Explain, set up and use Fluid Base for Divi in WordPress. Use for questions about what the plugin does, when to adopt it, how its fluid type and spacing scales reach Divi 5 or Divi 4, and how to manage presets, field exceptions, sync and recovery. Pair with scoville-ui for design work and consistency checks when Fluid Base is active or --fb- variables appear, including typography, spacing, widths, Schriftgrößen and Abstände."
 compatibility: "Agent Skills host. Designed for Codex. Guidance works from supplied evidence. Site changes require authorized WordPress access to Divi and Fluid Base. Scoville UI is optional. Visual checks require a browser or supplied renders. Measuring live layout needs browser access. Other hosts untested."
 ---
 
 # Fluid Base for Divi
 
-Find the setting that controls the requested result. A larger heading on one page, a different size for every Blurb title and a change to the whole type scale are three different jobs.
+Fluid Base is a WordPress plugin that gives a Divi site a shared set of font sizes, spacing and layout defaults. You still build pages in Divi. Use Fluid Base when the same design decisions should carry through to new content and existing layouts without entering a phone, tablet and desktop value on every module. A single unusual heading is usually a local Divi edit.
+
+## How a setting reaches the page
+
+1. **Define the values.** In WordPress open Divi → Fluid Base → Setup → Fluid Base Setup. Set the viewport range, the starting sizes and growth for Body, H1 and spacing. The plugin derives named sizes and outputs CSS variables using `clamp()` for fluid values. Fluid sizes change continuously with the viewport between the two limits and hold their endpoint values beyond them. A scale with zero growth stays fixed.
+2. **Connect the fields.** An override tells Fluid Base where to apply a value. A preset can make many connections at once. An area assignment can cover a template, a module assignment can cover connected instances of one type, and an individual Divi field can use a variable directly where supported. An enabled override can also supply a fixed value where the field accepts CSS.
+3. **Follow the result.** Divi 5 exposes shared values through Divi variables. Override Sync can update supported saved Builder fields and records their original state. Divi 4 applies shared styling through CSS and leaves saved page content intact. A variable can exist even when no override uses it. Check the actual field, any local exception and the rule that wins on the page.
+
+For example, increasing the spacing scale can change both card padding and section padding. If only the cards need more room, assign a larger existing step to the relevant card padding. If just one card differs, edit that instance. A change to column order at phone width still belongs in the layout settings.
+
+For a product question, explain the benefit and trace one relevant example. For an existing site, distinguish adopting fluid type alone from also replacing spacing and layout defaults. No site access is needed for that. For a site task, apply the steps below to the affected elements.
+
+Use the [online user manual](https://fluid-base-for-divi.com/user-manual/) for control names and procedures. Start with [how the design applies](https://fluid-base-for-divi.com/user-manual/#before-you-start) or [the worked example](https://fluid-base-for-divi.com/user-manual/#blurb-example). Match the instructions to the installed version. If the manual is unavailable, use the bundled references and mark unverified version details.
 
 ## Working with Scoville UI
 
@@ -43,4 +55,4 @@ For a local change, identify what should change and what must stay unchanged. Fo
 
 Use the evidence selected above. After authorized settings changes check the panel result and relevant sync status. When rendered checks apply, inspect the winning declaration and the visible result at the affected widths. Compare Builder and frontend only where both matter. A defined variable alone cannot show that the element uses it. Report observed results separately from intended effects.
 
-For version differences consult the installed controls and the [Fluid Base manual](https://fluid-base-for-divi.com/user-manual/).
+For a diagnosis, trace one concrete path from the variable or fixed input through its assignment to the resulting field. If the evidence stops at configuration, say which part of the result remains unknown.
