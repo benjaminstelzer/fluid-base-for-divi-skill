@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluid Base for Divi"
+  short_description: "Set up and troubleshoot Fluid Base in WordPress and Divi"
+  default_prompt: "Use $fluid-base-for-divi to find which setting controls the typography and spacing on this Divi page."
